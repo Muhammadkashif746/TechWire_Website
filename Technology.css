@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hero container */
+#main-hero-sction {
+    width: 100%;
+    height: 6100px;
+    /* border: 1px solid blue; */
+    margin-top: 20px;
+    background-color: #F5F5F5;
+
+}
+
+/* sub-main */
+.sub-main-hero {
+    width: 99%;
+    height: 6100px;
+    /* border: 1px solid red; */
+    margin-top: 20px;
+    display: flex;
+}
+
+/* Left hero container */
+.left-hero-container {
+    width: 70%;
+    height: 6200px;
+    /* border: 1px solid black; */
+
+    /* border-right:1px solid blue; */
+}
+
+.hero-heading-left {
+    width: 70%;
+    height: 90px;
+    margin-top: 80px;
+    /* border: 1px solid black; */
+    margin-left: 50px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid #DDDDDD; 
+
+
+}
+
+.hero-heading-left h2 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-left: 100px;
+    margin-top: 40px;
+}
+
+/* Hero pic1 */
+.hero-pic1-container {
+    width: 89%;
+    height: 490px;
+    /* border: 1px solid black; */
+    margin-left: 5%;
+
+}
+
+.hero-pic1-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Pic1 text */
+.pic1-text-container {
+    width: 89%;
+    height: 330px;
+    /* border: 1px solid black; */
+    margin-left: 5%;
+    margin-top: 5px;
+    border-bottom: 50;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+.hero-pic2-container {
+    width: 89%;
+    height: 440px;
+    /* border: 1px solid black; */
+    margin-left: 5%;
+    margin-top: 90px;
+}
+
+.hero-pic2-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* HEading and paras styling  */
+.Heading-T1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 20px;
+}
+
+.Para-T1 {
+    font-size: 18px;
+    font-weight: lighter;
+}
+
+.pic2-text-container {
+    width: 89%;
+    height: 300px;
+    /* border: 1px solid black; */
+    margin-left: 5%;
+    margin-top: 10px;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+
+
+/* Right hero container  */
+#right-hero-container {
+    width: 29%;
+    height: 6100px;
+    /* border: 1px solid red; */
+    margin-left: 6px;
+  border-left: 1px solid #DDDDDD;
+
+}
+
+
+.right-hero-heading {
+    width: 60%;
+    height: 400px;
+    /* border: 1px solid blue; */
+    margin-top: 90px;
+    margin-left: 20px;
+
+}
+
+.right-hero-heading h2 {
+    font-size: 33px;
+    font-weight: 700;
+
+}
+
+.right-hero-heading p {
+    font-size: 35px;
+    font-weight: 1000;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+/* right pic cointainer */
+.right-pic-container {
+    width: 85%;
+    height: 590px;
+    /* border: 1px solid blue; */
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.right-pic-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* bottom right text */
+.bottom-right-text{
+     width: 82%;
+    height: 430px;
+    /* border: 1px solid blue; */
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.bottom-right-text h2{
+    font-size: 25px;
+    font-weight: 900;
+}
+.bottom-right-text p{
+     font-size: 18px;
+    font-weight: lighter;
+    margin-bottom: 9px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* search btn */
+.search-input{
+     width: 300px;
+    height: 40px;
+    /* border-radius: 6px; */
+    font-size: 25px;
+    border: 1px solid rgba(0, 0 ,0 ,0.2);
+    outline: none;
+    padding: 25px 10px;
+    margin-left: 30px;
+    
+}
+input:focus{
+    border-color: white;
+}
+/* news */
+/* news sections starts heere  */
+#news-container{
+    width: 100%;
+    height: 200px;
+    margin-top: 40px;
+     /* border: 1px solid black;  */
+      background-image: url(images/news1.svg);
+    background-repeat: no-repeat;
+    background-size:cover;
+
+
+}
+.both-container{
+    width:90%;
+    height: 150px;
+     /* border: 1px solid blue;  */
+    display: flex;
+     justify-content: space-evenly; 
+     margin-top: 60px;
+      
+}
+.news-heading{
+    width: 45%;
+    height: 90px;
+    /* border: 1px solid red; */
+    margin-top: 40px;
+   
+}
+.news-input{
+    width: 49%;
+    height: 90px;
+      /* border: 1px solid red;   */
+     margin-top: 70px; 
+    
+}
+.heading-new{
+        font-size: 35px;
+        font-weight: 800;
+}
+.input{
+    width: 350px;
+    height: 40px;
+    border-radius: 6px;
+    font-size: 18px;
+    border: 1px solid rgba(0, 0 ,0 ,0.2);
+    outline: none;
+    padding: 12px 25px;
+    
+}
+input:focus{
+    border-color: #6c63ff;
+}
+.subscribe-button{
+padding: 12px 45px;
+border: none;
+border-radius: 6px;
+font-size: 17px;
+background-color: #1b10ed;
+color: white;
+margin-left: 30px;
+
+
+}
+.subscribe-button:hover{
+   background-color: #6c63ff;
+}
+
+

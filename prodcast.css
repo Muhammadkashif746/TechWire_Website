@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#hero-prodcast-continer {
+    width: 100%;
+    height: 560px;
+    /* border: 1px solid red; */
+    margin-top: 60px;
+
+}
+
+.sub-prodcast-container {
+    width: 98%;
+    height: 550px;
+    /* border: 1px solid black; */
+    margin-left: 15px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Text-image-p-hero {
+    width: 44%;
+    height: 450px;
+    /* border: 1px solid blue; */
+    margin-left: 10px;
+}
+
+.Text-image-p-hero h1 {
+    font-size: 55px;
+    font-weight: 800;
+}
+
+.Text-image-p-hero p {
+    font-size: 17px;
+    /* font-weight: lighter; */
+    font-weight: 100px;
+
+}
+
+.img-hero {
+    width: 49%;
+    height: 410px;
+    /* border: 1px solid blue; */
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.Text-image-p-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+}
+
+/* Last ep heading */
+#lastest-ep-heading {
+    width: 100%;
+    height: 120px;
+    /* border: 1px solid red; */
+    margin-top: 50px;
+}
+
+.heading-container {
+    width: 43%;
+    height: 110px;
+    /* border: 1px solid black; */
+    margin-left: 30px;
+}
+.heading-container h1{
+    font-size: 35px;
+    font-weight: 800;
+}
+.heading-container p{
+    margin-top: 20px;
+    font-size: 17px;
+}
+
+/* lastest sections starts here */
+#hero-prodcast-continer{
+  width: 100%;
+    height: 500px;
+    /* border: 1px solid red; */
+    margin-top: 60px;
+}
+.sub-prodcast-container{
+ width: 98%;
+    height: 500px;
+    /* border: 1px solid black; */
+    margin-left: 15px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.lastest-ep-text{
+    width: 44%;
+    height: 450px;
+    /* border: 1px solid blue; */
+    margin-left: 10px;
+}
+
+.lastest-ep-text h1 {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.lastest-ep-text p {
+    font-size: 17px;
+    /* font-weight: lighter; */
+    font-weight: 100px;
+
+}
+/* Btn styling */
+.btn-last-ep{
+    margin-top: 30px;
+    width: 150px;
+    border-radius: 19px;
+    padding: 9px 5px;
+    font-size: 15px;
+    font-weight: 500;
+    
+    color: blue;
+    /* border: 1px solid blue; */
+}
+.btn-last-ep:hover{
+    background: blue;
+    color: white;
+}
+
+
+/* Prommer banaer */
+#promo-bannar {
+    width: 100%;
+    height: 150px;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+
+.promo-img {
+    width: 80%;
+    height: 120px;
+    /* border: 1px solid red; */
+    background-image: url(images/promo-img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* Hero footer section  */
+/* Techonology sections starts here  */
+#techonology-section {
+    width: 100%;
+    height: 600px;
+    /* border: 1px solid red; */
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.technology-1 {
+    width: 99%;
+    height: 590px;
+    /* border:1px solid red; */
+    margin-top: 10px;
+}
+
+.techonology-section h2 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.T-cards-container {
+    width: 100%;
+    height: 250px;
+    /* border: 1px solid black; */
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card1-techn {
+    width: 32%;
+    height: 242px;
+    /* border: 1px solid red; */
+}
+
+.card1-techn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card1-techn2 {
+    width: 32%;
+    height: 200px;
+    /* border: 1px solid red; */
+}
+
+/* Futher calls heading  */
+.card-h {
+    font-size: 22px;
+    font-weight: bolder;
+}
+
+.card-p2 {
+    font-size: 19px;
+    font-weight: lighter;
+}
+/* news sections starts heere  */
+#news-container{
+    width: 100%;
+    height: 200px;
+    margin-top: 40px;
+     /* border: 1px solid black;  */
+      background-image: url(images/news1.svg);
+    background-repeat: no-repeat;
+    background-size:cover;
+
+
+}
+.both-container{
+    width:90%;
+    height: 150px;
+     /* border: 1px solid blue;  */
+    display: flex;
+     justify-content: space-evenly; 
+     margin-top: 60px;
+      
+}
+.news-heading{
+    width: 45%;
+    height: 90px;
+    /* border: 1px solid red; */
+    margin-top: 40px;
+   
+}
+.news-input{
+    width: 49%;
+    height: 90px;
+      /* border: 1px solid red;   */
+     margin-top: 70px; 
+    
+}
+.heading-new{
+        font-size: 35px;
+        font-weight: 800;
+}
+.input{
+    width: 350px;
+    height: 40px;
+    border-radius: 6px;
+    font-size: 18px;
+    border: 1px solid rgba(0, 0 ,0 ,0.2);
+    outline: none;
+    padding: 12px 25px;
+    
+}
+input:focus{
+    border-color: #6c63ff;
+}
+.subscribe-button{
+padding: 12px 45px;
+border: none;
+border-radius: 6px;
+font-size: 17px;
+background-color: #1b10ed;
+color: white;
+margin-left: 30px;
+
+
+}
+.subscribe-button:hover{
+   background-color: #6c63ff;
+}
+
+

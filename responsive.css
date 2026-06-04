@@ -1,0 +1,1285 @@
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+   /* HAMBURGER MENU — injected via JS into header */
+
+.hamburger-btn {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1100;
+    margin-left: auto;
+}
+
+.hamburger-btn span {
+    display: block;
+    width: 24px;
+    height: 2.5px;
+    background-color: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Animated X when open */
+.hamburger-btn.open span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+.hamburger-btn.open span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+.hamburger-btn.open span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* Mobile slide-down nav drawer */
+.mobile-nav-drawer {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.98);
+    backdrop-filter: blur(12px);
+    z-index: 1050;
+    padding: 10px 0 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.10);
+    border-top: 1px solid #eee;
+    transform: translateY(-10px);
+    opacity: 0;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    pointer-events: none;
+}
+
+.mobile-nav-drawer.open {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: all;
+}
+
+.mobile-nav-drawer a {
+    text-decoration: none;
+    color: #222;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 13px 28px;
+    border-bottom: 1px solid #f0f0f0;
+    letter-spacing: 1px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.mobile-nav-drawer a:last-child {
+    border-bottom: none;
+}
+
+.mobile-nav-drawer a:hover {
+    background: #f5f4ff;
+    color: #5b4ff5;
+}
+
+.mobile-nav-drawer .drawer-actions {
+    display: flex;
+    gap: 12px;
+    padding: 16px 28px 0;
+    flex-wrap: wrap;
+}
+
+.mobile-nav-drawer .drawer-subscribe {
+    background: #5b4ff5;
+    color: white !important;
+    border-radius: 6px;
+    padding: 10px 22px !important;
+    font-size: 14px !important;
+    font-weight: 700;
+    border: none;
+    letter-spacing: 0;
+    border-bottom: none !important;
+}
+
+.mobile-nav-drawer .drawer-signin {
+    color: #333 !important;
+    font-size: 14px !important;
+    font-weight: 700;
+    padding: 10px 0 !important;
+    border-bottom: none !important;
+    letter-spacing: 0;
+}
+
+
+/* ════════════════════════════════════════════
+   TABLET  (≤ 1024px)
+════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+
+    /* ── HEADER ── */
+    .header {
+        padding: 18px 20px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav {
+        margin-left: 20px;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .right_nav {
+        padding-left: 20px;
+    }
+
+    .subscribe {
+        padding-left: 20px;
+        font-size: 16px;
+    }
+
+    .signIN {
+        padding-left: 20px;
+        font-size: 14px;
+    }
+
+    .search-btn1 {
+        margin-left: 20px;
+    }
+
+    /* ── INDEX — HERO ── */
+    #Hero-Section {
+        height: auto;
+        flex-direction: column;
+    }
+
+    .hero1 {
+        width: 95%;
+        height: 400px;
+        margin-left: 15px;
+    }
+
+    .hero2 {
+        width: 95%;
+        height: auto;
+        margin-left: 15px;
+        margin-top: 20px;
+    }
+
+    .hero1-a {
+        margin-top: 200px;
+        margin-left: 20px;
+    }
+
+    .hero-a-heading2 {
+        font-size: 28px;
+    }
+
+    /* ── EDITOR SECTION ── */
+    #Editor-section {
+        height: auto;
+        flex-direction: column;
+        margin-top: 40px;
+    }
+
+    .Editor-a {
+        width: 95%;
+        margin-left: 15px;
+        height: auto;
+    }
+
+    .Editor-b {
+        width: 95%;
+        margin-left: 15px;
+        margin-top: 20px;
+        height: auto;
+    }
+
+    .Editor-b1 h2 {
+        margin-top: 20px;
+    }
+
+    /* ── TECH REVIEWS ── */
+    #Tech-Reviews {
+        height: auto;
+        flex-direction: column;
+        margin-top: 40px;
+    }
+
+    .review-box-container {
+        width: 95%;
+        margin-left: 15px;
+        height: auto;
+    }
+
+    .review-mainpic-container {
+        width: 95%;
+        margin-left: 15px;
+        height: auto;
+        margin-top: 30px;
+    }
+
+    .right-pic-review {
+        height: 350px;
+    }
+
+    /* ── MUST READ ── */
+    #must-read-section {
+        height: auto;
+        flex-direction: column;
+        margin-top: 50px;
+    }
+
+    .iphone-pm,
+    .car-silicon {
+        width: 100%;
+        height: 320px;
+    }
+
+    .read-headig {
+        margin-top: 130px;
+    }
+
+    /* ── TECHNOLOGY SECTION ── */
+    #techonology-section {
+        height: auto;
+        margin-top: 50px;
+    }
+
+    .technology-1 {
+        width: 98%;
+        height: auto;
+    }
+
+    .T-cards-container {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .card1-techn {
+        width: 48%;
+        height: 200px;
+    }
+
+    .card1-techn2 {
+        width: 48%;
+        height: auto;
+        margin-bottom: 15px;
+    }
+
+    /* ── GADGETS & SOFTWARE ── */
+    #gadgets-software-container {
+        height: auto;
+    }
+
+    .pic_G-container {
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .Gpic-section {
+        width: 100%;
+        height: 300px;
+        margin-bottom: 15px;
+    }
+
+    .text_G-container {
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .textG-section {
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .pic2-G-container {
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .pics2G-section {
+        width: 100%;
+        height: auto;
+        margin-bottom: 15px;
+    }
+
+    /* ── GAMES ── */
+    #games-container {
+        height: auto;
+        margin-top: 50px;
+    }
+
+    .game-section {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .gameA-container,
+    .gameB-container {
+        width: 98%;
+        height: 320px;
+        margin-left: 10px;
+        margin-bottom: 15px;
+    }
+
+    .gameA-text,
+    .gameB-text {
+        margin-top: 160px;
+    }
+
+    /* ── PODCAST (index) ── */
+    .Sub-prodcast {
+        height: auto;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .img-prodcast {
+        width: 150px;
+        height: 150px;
+        margin-left: 20px;
+    }
+
+    .prodcast-section {
+        width: 55%;
+    }
+
+    .prodcast-btn {
+        width: auto;
+    }
+
+    /* ── NEWS NEWSLETTER ── */
+    #news-container {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .both-container {
+        flex-direction: column;
+        height: auto;
+        margin-top: 20px;
+        align-items: flex-start;
+        padding-left: 20px;
+        gap: 20px;
+    }
+
+    .news-heading {
+        width: 90%;
+        height: auto;
+        margin-top: 10px;
+    }
+
+    .news-input {
+        width: 90%;
+        height: auto;
+        margin-top: 10px;
+    }
+
+    .input {
+        width: 260px;
+    }
+
+    /* ── FOOTER ── */
+    .footer-container {
+        width: 95%;
+        margin-left: 20px;
+    }
+
+    .col {
+        width: 160px;
+        margin: 15px 10px;
+    }
+
+    /* ── INNER PAGES (Apps/Gadget/Games/Software/Technology) ── */
+    #main-hero-sction {
+        height: auto !important;
+    }
+
+    .sub-main-hero {
+        flex-direction: column;
+        height: auto !important;
+    }
+
+    .left-hero-container {
+        width: 98%;
+        height: auto !important;
+    }
+
+    #right-hero-container {
+        width: 98%;
+        height: auto !important;
+        border-left: none;
+        border-top: 1px solid #DDDDDD;
+        margin-left: 0;
+        padding-top: 20px;
+    }
+
+    .hero-heading-left {
+        width: 90%;
+        height: auto;
+        margin-top: 40px;
+        margin-left: 20px;
+    }
+
+    .hero-pic1-container {
+        width: 95%;
+        height: 350px;
+        margin-left: 2.5%;
+    }
+
+    .hero-pic2-container {
+        width: 95%;
+        margin-left: 2.5%;
+    }
+
+    /* ── PODCAST PAGE ── */
+    .sub-prodcast-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .Text-image-p-hero {
+        width: 95%;
+        height: auto;
+    }
+
+    .img-hero {
+        width: 95%;
+        height: 300px;
+        margin-left: 2.5%;
+    }
+}
+
+
+/* ════════════════════════════════════════════
+   LARGE MOBILE  (≤ 768px)
+════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+    /* ══════════════════════════════════════════
+       HEADER — Hamburger style (matches screenshot)
+       Logo left  |  ≡ right
+    ══════════════════════════════════════════ */
+    #main-header {
+        height: 64px;
+    }
+
+    .header {
+        padding: 0 20px;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        background: rgba(255,255,255,0.95);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(0,0,0,0.07);
+    }
+
+    /* Logo area — show icon + brand name */
+    .header_logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .header_logo .icon img {
+        width: 36px;
+        height: 36px;
+    }
+
+    /* "TechWire" brand name next to logo */
+    .header_logo::after {
+        content: "TechWire";
+        font-size: 20px;
+        font-weight: 800;
+        color: #222;
+        letter-spacing: -0.3px;
+    }
+
+    /* Hide desktop nav links & right buttons */
+    nav {
+        display: none !important;
+    }
+
+    .right_nav {
+        display: none !important;
+    }
+
+    /* Show hamburger button */
+    .hamburger-btn {
+        display: flex;
+    }
+
+    /* ══════════════════════════════════════════
+       HERO SECTION — Image on top, text below
+       Matches screenshot: full-width photo,
+       then white card with category + title + para
+    ══════════════════════════════════════════ */
+
+    /* Outer wrapper — stacks vertically */
+    #Hero-Section {
+        display: flex !important;
+        flex-direction: column !important;
+        height: auto !important;
+        margin-top: 0 !important;
+        width: 100% !important;
+    }
+
+    /* The slider div — just the image, fixed height, no text inside */
+    .hero1,
+    #heroSection {
+        width: 100% !important;
+        height: 250px !important;       /* Fixed image height on mobile */
+        min-height: 250px !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        display: block !important;      /* Remove flex so text block sits below */
+        position: relative !important;
+        overflow: hidden !important;
+    }
+
+    /* Text block — pulled OUT of the image, sits below as white card */
+    .hero1-a {
+        position: static !important;    /* Override desktop absolute-like margin trick */
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        margin-top: 0 !important;       /* CRITICAL: kills the 300px desktop margin */
+        margin-left: 0 !important;
+        padding: 20px 20px 24px !important;
+        background: #ffffff !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Category tag — small grey uppercase label */
+    .hero-a-heading1 {
+        display: block !important;
+        position: static !important;
+        font-size: 11px !important;
+        font-weight: 700 !important;
+        letter-spacing: 2.5px !important;
+        color: #888 !important;
+        margin-bottom: 12px !important;
+        text-transform: uppercase !important;
+    }
+
+    /* Big bold article title */
+    .hero-a-heading2 {
+        font-size: 22px !important;
+        font-weight: 800 !important;
+        color: #111 !important;
+        line-height: 1.35 !important;
+        margin-bottom: 0 !important;
+    }
+
+    /* Body paragraph */
+    .hero-a-para {
+        font-size: 14px !important;
+        line-height: 1.65 !important;
+        color: #444 !important;
+        font-weight: 400 !important;
+        margin-top: 12px !important;
+    }
+
+    /* Hide hero2 sidebar completely on mobile */
+    .hero2 {
+        display: none !important;
+    }
+
+    /* ── EDITOR SECTION ── */
+    #Editor-section {
+        height: auto;
+        flex-direction: column;
+        margin-top: 30px;
+    }
+
+    .Editor-a {
+        width: 95%;
+        margin-left: 10px;
+        height: auto;
+    }
+
+    .Editor-b {
+        width: 95%;
+        margin-left: 10px;
+        margin-top: 20px;
+        height: auto;
+    }
+
+    .Editor-b1 h2 {
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    #main-editor-box,
+    #main-editor-box2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .editor-box {
+        width: 92%;
+        height: 180px;
+        margin-bottom: 10px;
+    }
+
+    .editor-box2 {
+        width: 92%;
+        height: auto;
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    /* ── TECH REVIEWS ── */
+    #Tech-Reviews {
+        height: auto;
+        flex-direction: column;
+        margin-top: 30px;
+    }
+
+    .review-box-container {
+        width: 96%;
+        margin-left: 10px;
+        height: auto;
+    }
+
+    .review-mainpic-container {
+        width: 96%;
+        margin-left: 10px;
+        height: auto;
+        margin-top: 30px;
+    }
+
+    .main-box-review {
+        flex-direction: column;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .pic-R1 {
+        width: 100%;
+        height: 220px;
+    }
+
+    .text-R1 {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 10px;
+        height: auto;
+    }
+
+    .heading-R1 {
+        font-size: 20px;
+    }
+
+    .right-pic-review {
+        height: 260px;
+        width: 100%;
+    }
+
+    /* ── MUST READ ── */
+    .iphone-pm,
+    .car-silicon {
+        width: 100%;
+        height: 280px;
+    }
+
+    .read-headig {
+        margin-top: 100px;
+    }
+
+    .read-H {
+        font-size: 18px;
+    }
+
+    /* ── TECHNOLOGY SECTION ── */
+    .card1-techn {
+        width: 100%;
+        height: 200px;
+    }
+
+    .card1-techn2 {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-h {
+        font-size: 18px;
+    }
+
+    /* ── GADGETS & SOFTWARE ── */
+    .Gadget-heading {
+        margin-left: 4%;
+        font-size: 22px;
+    }
+
+    .software-heading {
+        margin-left: 8%;
+        font-size: 22px;
+    }
+
+    .two-pics-container {
+        width: 48%;
+        height: 150px;
+    }
+
+    .text2-section {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+    .text2-sec-heading {
+        font-size: 17px;
+    }
+
+    /* ── GAMES ── */
+    #games-container {
+        height: auto;
+        margin-top: 50px;
+    }
+
+    .game-section {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .gameA-container,
+    .gameB-container {
+        width: 100%;
+        height: 280px;
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+    .gameA-text,
+    .gameB-text {
+        margin-top: 130px;
+        margin-left: 15px;
+    }
+
+    .gameText-heading {
+        font-size: 20px;
+    }
+
+    /* ── PODCAST ── */
+    .img-prodcast {
+        width: 120px;
+        height: 120px;
+        margin-left: 10px;
+    }
+
+    .prodcast-section {
+        width: 60%;
+    }
+
+    .prodcast-section h2 {
+        font-size: 18px;
+    }
+
+    .prod-btn {
+        padding: 12px 20px;
+        font-size: 16px;
+        vertical-align: middle;
+        margin-left: 10px;
+    }
+
+    /* ── PROMO BANNER ── */
+    .promo-img {
+        width: 95%;
+        height: 90px;
+    }
+
+    /* ── NEWSLETTER ── */
+    .heading-new {
+        font-size: 24px;
+    }
+
+    .input {
+        width: 200px;
+        font-size: 15px;
+    }
+
+    .subscribe-button {
+        padding: 10px 25px;
+        font-size: 14px;
+        margin-left: 10px;
+    }
+
+    /* ── FOOTER ── */
+    #footer {
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .footer-container {
+        width: 95%;
+        margin-left: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        height: auto;
+    }
+
+    .col {
+        width: calc(50% - 20px);
+        float: none;
+        margin: 10px 0;
+    }
+
+    .footer-bottom {
+        width: 95%;
+        padding-top: 20px;
+    }
+
+    /* ── INNER PAGES ── */
+    #main-hero-sction {
+        height: auto !important;
+    }
+
+    .sub-main-hero {
+        flex-direction: column;
+        height: auto !important;
+    }
+
+    .left-hero-container {
+        width: 98%;
+        height: auto !important;
+    }
+
+    #right-hero-container {
+        width: 98%;
+        height: auto !important;
+        border-left: none;
+        border-top: 1px solid #DDDDDD;
+        margin-left: 0;
+        padding-top: 20px;
+    }
+
+    .hero-heading-left h2 {
+        font-size: 28px;
+        margin-left: 10px;
+    }
+
+    .Heading-T1 {
+        font-size: 22px !important;
+    }
+
+    .Para-T1 {
+        font-size: 15px !important;
+    }
+
+    .right-hero-heading h2 {
+        font-size: 24px !important;
+    }
+
+    /* ── PODCAST PAGE ── */
+    .Text-image-p-hero h1 {
+        font-size: 36px;
+    }
+
+    .img-hero {
+        height: 240px;
+    }
+
+    /* ── LOADER ── */
+    #loader {
+        font-size: 22px;
+    }
+}
+
+
+/* ════════════════════════════════════════════
+   MOBILE PORTRAIT  (≤ 480px)
+════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+    /* ── HEADER ── */
+    .header {
+        padding: 0 16px;
+        height: 60px;
+    }
+
+    #main-header {
+        height: 60px;
+    }
+
+    .header_logo .icon img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .header_logo::after {
+        font-size: 18px;
+    }
+
+    /* ── HERO ── */
+    .hero1,
+    #heroSection {
+        height: 210px !important;
+        min-height: 210px !important;
+    }
+
+    .hero1-a {
+        padding: 14px 16px 20px !important;
+        margin-top: 0 !important;
+    }
+
+    .hero-a-heading1 {
+        font-size: 10px !important;
+        letter-spacing: 2px !important;
+        margin-bottom: 8px !important;
+    }
+
+    .hero-a-heading2 {
+        font-size: 19px !important;
+        line-height: 1.3 !important;
+    }
+
+    .hero-a-para {
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+        margin-top: 8px !important;
+    }
+
+    /* ── EDITOR ── */
+    .Editor-a h2 {
+        font-size: 20px;
+        margin-left: 5px;
+    }
+
+    .editor-box {
+        width: 95%;
+        height: 160px;
+    }
+
+    .editor-box2 {
+        width: 95%;
+    }
+
+    .editor-box2 h3 {
+        font-size: 16px;
+    }
+
+    .Editor-b1 h2 {
+        font-size: 20px;
+    }
+
+    .Editor-b1 p {
+        font-size: 15px;
+    }
+
+    #email {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .Btn-edit {
+        padding: 10px 20px;
+        font-size: 15px;
+        margin-left: 0;
+        margin-top: 10px;
+        display: block;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* ── REVIEWS ── */
+    .review-topH {
+        font-size: 26px;
+    }
+
+    .pic-R1 {
+        height: 180px;
+    }
+
+    .heading-R1 {
+        font-size: 17px;
+    }
+
+    .para-Rb {
+        font-size: 14px;
+    }
+
+    .right-pic-review {
+        height: 200px;
+    }
+
+    .main-text-right {
+        font-size: 18px;
+    }
+
+    .sub-heading-right {
+        font-size: 16px;
+        margin-top: 15px;
+    }
+
+    .follower-para {
+        font-size: 14px;
+    }
+
+    /* ── PODCAST (index) ── */
+    .Sub-prodcast {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .img-prodcast {
+        width: 90px;
+        height: 90px;
+        margin-left: 0;
+    }
+
+    .prodcast-section {
+        width: 100%;
+    }
+
+    .prodcast-section h2 {
+        font-size: 16px;
+    }
+
+    .main-text-prodcast {
+        font-size: 14px;
+    }
+
+    .prodcast-btn {
+        width: 100%;
+    }
+
+    .prod-btn {
+        vertical-align: middle;
+        margin-left: 0;
+        margin-top: 10px;
+        padding: 10px 24px;
+        font-size: 15px;
+    }
+
+    /* ── MUST READ ── */
+    .iphone-pm,
+    .car-silicon {
+        height: 230px;
+    }
+
+    .read-headig {
+        margin-top: 80px;
+        margin-left: 10px;
+    }
+
+    .read-H {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .read-p {
+        font-size: 12px;
+    }
+
+    .readp2 {
+        font-size: 13px;
+    }
+
+    /* ── TECHNOLOGY ── */
+    .card1-techn {
+        height: 180px;
+    }
+
+    .card-h {
+        font-size: 16px;
+    }
+
+    .card-p {
+        font-size: 13px;
+    }
+
+    .card-p2 {
+        font-size: 14px;
+    }
+
+    /* ── GADGETS ── */
+    .Gadget-heading,
+    .software-heading {
+        display: block;
+        margin-left: 4%;
+        font-size: 20px;
+        margin-top: 15px;
+    }
+
+    .software-heading {
+        margin-left: 4%;
+    }
+
+    .Gpic-section {
+        height: 220px;
+    }
+
+    .textG-heading {
+        font-size: 18px;
+    }
+
+    .TextG-para {
+        font-size: 14px;
+    }
+
+    .two-pics-container {
+        height: 120px;
+    }
+
+    .text2-sec-heading {
+        font-size: 15px;
+    }
+
+    /* ── PROMO BANNER ── */
+    #promo-bannar {
+        margin-top: 50px;
+    }
+
+    .promo-img {
+        width: 98%;
+        height: 80px;
+    }
+
+    /* ── GAMES ── */
+    .gameA-container,
+    .gameB-container {
+        height: 240px;
+    }
+
+    .gameA-text,
+    .gameB-text {
+        margin-top: 100px;
+        margin-left: 10px;
+    }
+
+    .gameText-heading {
+        font-size: 17px;
+    }
+
+    /* ── NEWSLETTER ── */
+    #news-container {
+        padding: 15px 0;
+    }
+
+    .heading-new {
+        font-size: 20px;
+    }
+
+    .both-container {
+        padding-left: 10px;
+    }
+
+    .news-heading p {
+        font-size: 13px;
+    }
+
+    .input {
+        width: 180px;
+        font-size: 13px;
+        padding: 10px 15px;
+    }
+
+    .subscribe-button {
+        padding: 8px 18px;
+        font-size: 13px;
+        margin-left: 6px;
+    }
+
+    /* ── FOOTER ── */
+    .col {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .col H3 {
+        font-size: 18px;
+    }
+
+    .col img {
+        width: 130px;
+    }
+
+    .footer-bottom {
+        padding-top: 15px;
+    }
+
+    /* ── INNER PAGES ── */
+    .hero-heading-left {
+        margin-left: 10px;
+    }
+
+    .hero-heading-left h2 {
+        font-size: 22px;
+        margin-left: 0;
+    }
+
+    .hero-pic1-container {
+        height: 220px;
+    }
+
+    .Heading-T1 {
+        font-size: 18px !important;
+    }
+
+    .Para-T1 {
+        font-size: 13px !important;
+    }
+
+    .right-hero-heading {
+        width: 95%;
+    }
+
+    .right-hero-heading h2 {
+        font-size: 20px !important;
+    }
+
+    .right-hero-heading p {
+        font-size: 18px !important;
+    }
+
+    /* ── PODCAST PAGE ── */
+    .Text-image-p-hero h1 {
+        font-size: 26px;
+    }
+
+    .Text-image-p-hero p {
+        font-size: 14px;
+    }
+
+    .img-hero {
+        height: 200px;
+    }
+
+    /* ── TOP BUTTON ── */
+    #topBtn {
+        bottom: 12px;
+        right: 12px;
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    /* ── LOADER ── */
+    #loader {
+        font-size: 18px;
+    }
+}
